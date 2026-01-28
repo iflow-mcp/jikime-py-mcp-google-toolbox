@@ -1,0 +1,9 @@
+README.md
+pyproject.toml
+server.py
+iflow_mcp_jikime_py_mcp_google_toolbox.egg-info/PKG-INFO
+iflow_mcp_jikime_py_mcp_google_toolbox.egg-info/SOURCES.txt
+iflow_mcp_jikime_py_mcp_google_toolbox.egg-info/dependency_links.txt
+iflow_mcp_jikime_py_mcp_google_toolbox.egg-info/entry_points.txt
+iflow_mcp_jikime_py_mcp_google_toolbox.egg-info/requires.txt
+iflow_mcp_jikime_py_mcp_google_toolbox.egg-info/top_level.txt

@@ -1,5 +1,5 @@
 [project]
-name = "py-mcp-google-toolbox"
+name = "iflow-mcp_jikime_py-mcp-google-toolbox"
 version = "0.1.0"
 description = "Google Toolbox"
 authors = [
@@ -7,7 +7,7 @@ authors = [
 ]
 readme = "README.md"
 license = { text = "Apache-2.0" }
-requires-python = ">=3.12"
+requires-python = ">=3.11"
 dependencies = [
     "google>=3.0.0",
     "google-api-python-client>=2.169.0",
@@ -18,3 +18,16 @@ dependencies = [
     "python-dotenv>=1.1.0",
     "pydantic[email]>=2.11.4",
 ]
+
+[project.scripts]
+google-toolbox = "server:main"
+
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["server"]
+
+[tool.setuptools.packages.find]
+include = ["server*"]

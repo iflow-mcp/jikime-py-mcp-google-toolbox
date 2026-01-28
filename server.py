@@ -161,9 +161,7 @@ def get_google_credentials() -> Optional[Credentials]:
 
 # --- MCP 서버 인스턴스 생성 ---
 mcp = FastMCP(
-    name="py-mcp-google-toolbox",
-    version="0.1.0",
-    description="MCP Server for interacting with Google (Gmail, Calendar, Drive, Custom Search, etc.)"
+    name="py-mcp-google-toolbox"
 )
 
 
@@ -901,8 +899,8 @@ else:
     logger.info("초기 Google 자격 증명 확인 성공.")
 
 
-# --- 서버 실행 ---
-if __name__ == "__main__":
+def main():
+    """Entry point for the MCP server"""
     logger.info("MCP 서버 실행 시작...")
     logger.info("터미널에서 'mcp dev main.py' 명령어를 사용하여 서버를 실행하는 것이 일반적입니다.")
     try:
@@ -912,3 +910,7 @@ if __name__ == "__main__":
     except Exception as e:
         logger.exception(f"서버 실행 중 오류 발생: {e}")
 
+
+# --- 서버 실행 ---
+if __name__ == "__main__":
+    main()

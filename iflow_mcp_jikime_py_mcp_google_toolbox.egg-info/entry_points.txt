@@ -1,0 +1,2 @@
+[console_scripts]
+google-toolbox = server:main
